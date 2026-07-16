@@ -1,3 +1,4 @@
+import Link from "next/link";
 import Navbar from "./Navbar";
 export default function Hero() {
   return (
@@ -47,9 +48,12 @@ a captação de alunos.
               Iniciar Diagnóstico Inteligente
             </button>
 
-            <button className="rounded-xl border border-white/30 px-6 py-4 font-semibold hover:bg-white/10 transition">
-              Conhecer a Plataforma
-            </button>
+            <Link
+  href="/plataforma"
+  className="rounded-xl border border-white/30 px-6 py-4 font-semibold hover:bg-white/10 transition"
+>
+  Conhecer a Plataforma
+</Link>
           </div> 
           <div className="mt-8 flex flex-wrap gap-6 text-sm text-slate-300">
   <span>✓ Leva menos de 3 minutos</span>
