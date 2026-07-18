@@ -1,6 +1,20 @@
 export default function ModuleGrid() {
   return (
     <section className="mx-auto max-w-7xl px-8 py-24">
+      <div className="mb-8 text-sm text-slate-400">
+  <a
+    href="/"
+    className="hover:text-cyan-300 transition"
+  >
+    Home
+  </a>
+
+  <span className="mx-2">›</span>
+
+  <span className="text-cyan-300">
+    Plataforma
+  </span>
+</div>
 
       <span className="rounded-full border border-cyan-400/30 bg-cyan-400/10 px-4 py-2 text-sm text-cyan-300">
         Plataforma GeoNexus Educação
